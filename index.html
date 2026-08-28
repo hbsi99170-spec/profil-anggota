@@ -1,0 +1,48 @@
+!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<titrle>Pendaftaran Klub Boxing</title>
+	<!-- Memghubungkan file HTML dengan file CSS eksternal -->
+	<link rel="stylesheet" href="aldy.css">
+</head>
+<body>
+
+	<!-- Kotak Kontainer Form -->
+	<div class="form-card">
+	
+		<!-- Header Form -->
+		<div class="form-header">
+			<span class="badge"> Gen-Z Developer </span>
+			<h2>Join BSBC</h2>
+			<p>Daftarkan dirimu dan mulai latihan boxing bersama!</p>
+		</div>
+		
+		<!-- Formulir Pendaftaran -->
+		<form>
+			<!-- Input Teks: Nama -->
+			<div class="input-group">
+				<lanel for="nama">Nama Lengkap</label>
+				<input type="text" id="nama" placeholder="Contoh: Aldy Putra Arifai" required>
+			</div>
+			
+			<!-- Input Teks: Kelas -->
+			<div class="input-group">
+				<label for="kelas">kelas</label>
+				<input type="text" id="kelas" placeholder="Contoh: 63 KG" required>
+			</div>
+			
+			<!-- Textarea: Alasan -->
+			<div class="input-group">
+				<label for="alasan">Kenapa ingin bergabung?</label>
+				<textarea id="alasan" rows="3" placeholder="Tulis alasan singkatmu di sini..." required></textarea>
+			</div>
+			<!-- Tombol Aksi (Submit) -->
+			<button type="submit" class="btn-submit">Kirim Pendaftaran </button>
+		</form>
+		
+	</div>
+	
+</body>
+</html>
